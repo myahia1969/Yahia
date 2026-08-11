@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-cairo: 'Cairo', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-tajawal: 'Tajawal', system-ui, -apple-system, sans-serif;
+    --font-amiri: 'Amiri', 'Traditional Arabic', serif;
+    --font-alexandria: 'Alexandria', system-ui, sans-serif;
+  }
+
+  html, body {
+    direction: rtl;
+    text-align: right;
+    font-family: var(--font-cairo);
+  }
+}
+
+/* Custom font helper classes */
+.font-cairo {
+  font-family: var(--font-cairo);
+}
+
+.font-tajawal {
+  font-family: var(--font-tajawal);
+}
+
+.font-amiri {
+  font-family: var(--font-amiri);
+}
+
+.font-alexandria {
+  font-family: var(--font-alexandria);
+}
+
+/* Custom scrollbars and utility tweaks */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ==========================================================================
+   DARK MODE STYLING OVERRIDES (Warm, eye-friendly, luxury dark theme)
+   ========================================================================== */
+
+html.dark {
+  color-scheme: dark;
+  background-color: #121110 !important;
+  color: #F0EDE6 !important;
+}
+
+html.dark body {
+  background-color: #121110 !important;
+  color: #F0EDE6 !important;
+}
+
+/* Background Color Mappings in Dark Mode */
+html.dark .bg-\[\#FAF9F6\],
+html.dark .bg-\[\#FAF9F6\]\/95 {
+  background-color: #1A1816 !important;
+}
+
+html.dark .bg-[#F5F5F0] {
+  background-color: #161513 !important;
+}
+
+html.dark .bg-white {
+  background-color: #22201C !important;
+}
+
+html.dark .bg-\[\#EAE8E0\] {
+  background-color: #2C2923 !important;
+}
+
+html.dark .bg-\[\#EAE8E0\]\/70 {
+  background-color: rgba(44, 41, 35, 0.8) !important;
+}
+
+/* Borders in Dark Mode */
+html.dark .border-\[\#E5E2D9\],
+html.dark .border-\[\#5A5A40\]\/30 {
+  border-color: #38342E !important;
+}
+
+/* Typography in Dark Mode */
+html.dark .text-\[\#2D2A26\] {
+  color: #F0EDE6 !important;
+}
+
+html.dark .text-\[\#4A4740\] {
+  color: #DDD9CE !important;
+}
+
+html.dark .text-\[\#5A5A40\] {
+  color: #D6D3BF !important;
+}
+
+html.dark .text-\[\#A09D94\] {
+  color: #A39F95 !important;
+}
+
+/* Inputs, Selects, and Textareas in Dark Mode */
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: #2B2822 !important;
+  color: #F0EDE6 !important;
+  border-color: #3D3830 !important;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #8A867C !important;
+}
+
+/* Modals & Popovers in Dark Mode */
+html.dark .bg-white\/90,
+html.dark .bg-white\/95 {
+  background-color: rgba(34, 32, 28, 0.95) !important;
+}
+

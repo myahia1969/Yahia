@@ -1,0 +1,6 @@
+{
+  "name": "عائلة يحيى",
+  "description": "عائلة يحيى - منصة التواصل العائلي والتراث وشجرة الأنساب والتقويم العائلي",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
